@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:app_pdsa_auditoria/pages/login_page.dart';
+import 'package:pdsa_app/pages/login_page.dart';
 
 void main() {
   runApp(const PdsaApp());
@@ -14,11 +14,16 @@ class PdsaApp extends StatelessWidget {
       title: 'PDSA Auditoria',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-          primarySwatch: Colors.green,
+        primarySwatch: Colors.green,
         colorScheme: ColorScheme.fromSeed(
           seedColor: const Color(0xFF2E7D32),
           primary: const Color(0xFF2E7D32),
           secondary: const Color(0xFF4CAF50),
+        ),
+        useMaterial3: true,
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Color(0xFF2E7D32),
+          foregroundColor: Colors.white,
         ),
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
